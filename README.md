@@ -1,3 +1,3 @@
-# Zandberg Design & Build website
+# Zandberg Design & Build
 
-Draft website. Not published yet.
+Website for Zandberg Design & Build, interior design and construction for Silicon Valley homes.
