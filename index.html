@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zandberg Design &amp; Build</title>
-<meta name="claude:search" content="A draft luxury website for a design and build renovation firm in Silicon Valley. Visitors see professional project photography, read client testimonials, meet the family team and request a private consultation. Black, chocolate brown and warm ivory palette with light geometric sans-serif type.">
+<meta name="description" content="Zandberg Design &amp; Build: interior design and construction for Silicon Valley homes, from one family team. One team, one contract, one budget.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -166,7 +166,6 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 </head>
 <body>
 
-<div class="draft">Draft for review. Not published.</div>
 
 <div class="topbar"><div class="wrap">
   <span>Silicon Valley, California &nbsp;·&nbsp; By appointment</span>
@@ -373,7 +372,7 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
         <select id="budget" name="budget"><option value="">Choose one</option><option>$100K to $250K</option><option>$250K to $500K</option><option>$500K to $1M</option><option>Over $1M</option><option>Not sure yet</option></select></div>
       <div class="full"><label for="msg">Tell us about your home</label><textarea id="msg" name="msg"></textarea></div>
       <div class="full"><button class="btn light" type="submit">Request a consultation</button></div>
-      <div class="sent" id="sent" role="status">Thank you. This is a draft site, so the form isn't connected yet. Nothing was sent.</div>
+      <div class="sent" id="sent" role="status">Thank you. Your email app is opening with your request to info@primor-interiors.com. Press Send there and we will be in touch.</div>
     </form>
   </div>
 </section>
@@ -405,9 +404,12 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
   dots.forEach((d,n)=>d.addEventListener('click',()=>{clearInterval(timer);show(n);start()}));
   start();
   const f=document.getElementById('f');
-  f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').style.display='block';f.reset()});
+  f.addEventListener('submit',e=>{e.preventDefault();
+    const d=new FormData(f),L={name:'Name',phone:'Phone',email:'Email',addr:'Project address',date:'Preferred date',time:'Preferred time',type:'Project',budget:'Investment range',msg:'About the home'};
+    const body=Object.keys(L).map(k=>L[k]+': '+(d.get(k)||'')).join('\n');
+    location.href='mailto:info@primor-interiors.com?subject='+encodeURIComponent('Private consultation request')+'&body='+encodeURIComponent(body);
+    document.getElementById('sent').style.display='block'});
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
