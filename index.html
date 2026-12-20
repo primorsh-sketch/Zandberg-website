@@ -4,144 +4,158 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zandberg Design &amp; Build</title>
-<meta name="claude:search" content="A draft company website for a design and build renovation firm in Silicon Valley. Visitors read about services, see a project gallery, meet the family team and request a consultation. Minimal espresso brown, ivory and white palette with thin uppercase type, like a boutique interior studio.">
+<meta name="claude:search" content="A draft luxury website for a design and build renovation firm in Silicon Valley. Visitors see professional project photography, read client testimonials, meet the family team and request a private consultation. Chocolate brown, warm ivory and white palette with an elegant serif display font and thin sans-serif labels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--black:#2b1d16;--deep:#1c130f;--ink:#1f1612;--soft:#6a5a50;--mute:#9a877a;--white:#ffffff;--paper:#fbf8f4;--line:#e7ddd2;--concrete:#f4eee7;--sand:#cdb9a6}
+:root{color-scheme:light;--choc:#3b2219;--deep:#24140e;--ink:#22150f;--soft:#6b5a4f;--mute:#9b8777;--white:#ffffff;--paper:#fbf8f3;--ivory:#f4ede4;--line:#e6dbcf;--sand:#d8c2ab;--copper:#a9744f}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--white);color:var(--ink);font:16px/1.75 Montserrat,system-ui,sans-serif;font-weight:300;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.8 Montserrat,system-ui,sans-serif;font-weight:300;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-h1,h2,h3{font-weight:300;margin:0;line-height:1.15}
-h2{font-size:clamp(28px,3.6vw,44px);letter-spacing:.02em}
-h3{font-size:15px;font-weight:400;letter-spacing:.18em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;margin:0;line-height:1.08}
+h2{font-size:clamp(34px,4.2vw,56px)}
+h2 em,h1 em{font-style:italic}
+h3{font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;margin:0}
 p{margin:0 0 1em}
-.eyebrow{font-size:12px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
-.lead{font-size:clamp(16px,1.4vw,18px);color:var(--soft);max-width:60ch}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--copper);margin-bottom:20px}
+.lead{font-size:clamp(15px,1.3vw,17px);color:var(--soft);max-width:58ch}
 .center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
-.btn{display:inline-block;background:var(--black);color:#fff;border:1px solid var(--black);border-radius:999px;padding:13px 30px;font:400 13px/1 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
-.btn:hover{background:#45312a}
-.btn.light{background:#fff;color:var(--black);border-color:#fff}
-.btn.light:hover{background:#f1e9e1}
-.btn.ghost{background:transparent;color:var(--black)}
-:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
-.draft{background:var(--concrete);color:var(--soft);font-size:12px;letter-spacing:.08em;text-align:center;padding:6px 16px}
+.btn{display:inline-block;background:var(--choc);color:#fff;border:1px solid var(--choc);border-radius:999px;padding:14px 32px;font:500 11px/1 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .3s}
+.btn:hover{background:var(--deep)}
+.btn.light{background:#fff;color:var(--choc);border-color:#fff}
+.btn.light:hover{background:var(--ivory)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.draft{background:var(--ivory);color:var(--soft);font-size:11px;letter-spacing:.1em;text-align:center;padding:6px 16px}
 
-/* top bar, like a contractor site */
-.topbar{background:var(--deep);color:#d9cbbd;font-size:12px;letter-spacing:.06em}
-.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding-top:8px;padding-bottom:8px}
-.topbar span{white-space:nowrap}
+.topbar{background:var(--deep);color:#d9c8b8;font-size:11px;letter-spacing:.08em}
+.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding-top:9px;padding-bottom:9px}
 
-/* header */
-header{position:sticky;top:0;z-index:5;background:rgba(251,248,244,.97);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:rgba(251,248,243,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:84px}
 .logo{display:flex;flex-direction:column;line-height:1}
-.logo b{font-weight:300;font-size:24px;letter-spacing:.34em}
-.logo small{font-size:10px;font-weight:400;letter-spacing:.42em;color:var(--soft);margin-top:7px}
-.links{display:flex;gap:30px;font-size:12px;font-weight:400;letter-spacing:.2em;text-transform:uppercase}
-.links a:hover{color:var(--mute)}
-.nav .btn{padding:11px 22px;font-size:11px}
-@media(max-width:940px){.links{display:none}}
-@media(max-width:480px){.nav .btn{display:none}.logo b{font-size:20px}}
+.logo b{font-weight:300;font-size:23px;letter-spacing:.36em}
+.logo small{font-size:9px;font-weight:500;letter-spacing:.46em;color:var(--copper);margin-top:8px}
+.links{display:flex;gap:30px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
+.links a:hover{color:var(--copper)}
+.nav .btn{padding:12px 22px;font-size:10px}
+@media(max-width:980px){.links{display:none}}
+@media(max-width:500px){.nav .btn{display:none}.logo b{font-size:20px}}
 
-/* hero slider */
-.hero{position:relative;height:min(84vh,780px);min-height:520px;overflow:hidden;background:var(--deep)}
-.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease}
-.slide.on{opacity:1}
-@media(prefers-reduced-motion:reduce){.slide{transition:none}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,19,15,.66),rgba(28,19,15,.18) 65%,rgba(28,19,15,0))}
-.hero .copy{position:absolute;z-index:1;left:0;right:0;bottom:clamp(48px,10vh,110px);color:#fff}
+.hero{position:relative;height:min(88vh,820px);min-height:540px;overflow:hidden;background:var(--deep)}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);transition:opacity 1.8s ease,transform 8s ease}
+.slide.on{opacity:1;transform:scale(1)}
+@media(prefers-reduced-motion:reduce){.slide{transition:none;transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,20,14,.15) 0%,rgba(36,20,14,.05) 40%,rgba(36,20,14,.7) 100%)}
+.hero .copy{position:absolute;z-index:1;left:0;right:0;bottom:clamp(56px,11vh,120px);color:#fff}
 .hero .eyebrow{color:var(--sand)}
-.hero h1{font-size:clamp(36px,5.6vw,68px);letter-spacing:.01em;max-width:15ch}
-.hero p{font-size:clamp(16px,1.5vw,19px);color:#efe6dd;max-width:48ch;margin:22px 0 32px}
-.dots{position:absolute;z-index:1;right:28px;bottom:28px;display:flex;gap:10px}
-.dots button{width:9px;height:9px;border-radius:50%;border:1px solid #fff;background:transparent;padding:0;cursor:pointer}
+.hero h1{font-size:clamp(44px,6.6vw,92px);max-width:13ch}
+.hero p{font-size:clamp(15px,1.4vw,18px);color:#f1e7dd;max-width:50ch;margin:24px 0 34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.dots{position:absolute;z-index:1;right:28px;bottom:30px;display:flex;gap:10px}
+.dots button{width:28px;height:2px;border:0;background:rgba(255,255,255,.45);padding:0;cursor:pointer}
 .dots button[aria-current=true]{background:#fff}
 
-section{padding:clamp(72px,10vw,128px) 0}
-.concrete{background:var(--concrete)}
-.dark{background:var(--black);color:#fff}
-.dark .lead{color:#d2c3b5}.dark .eyebrow{color:var(--sand)}
+.trust{background:var(--choc);color:#efe4d8}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:26px;padding-bottom:26px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;text-align:center}
+.trust span{border-left:1px solid rgba(216,194,171,.3);padding:4px 8px}
+.trust span:first-child{border-left:0}
+@media(max-width:860px){.trust .wrap{grid-template-columns:1fr 1fr}.trust span{border-left:0}}
 
-/* intro */
-.intro h2{max-width:24ch;margin:0 auto}
-.intro .lead{margin-top:24px}
+section{padding:clamp(80px,11vw,140px) 0}
+.ivory{background:var(--ivory)}
+.dark{background:var(--choc);color:#fff}
+.dark .lead{color:#dccbbb}.dark .eyebrow{color:var(--sand)}
 
-/* services, like a contractor's service list */
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
-.svc div{background:#fff;padding:38px 32px 34px}
-.svc .n{font-size:12px;letter-spacing:.2em;color:var(--mute);margin-bottom:22px}
+.intro h2{max-width:20ch;margin:0 auto}
+.intro .lead{margin-top:28px}
+.sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--copper);margin-top:18px}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:60px}
+.svc div{background:var(--paper);padding:42px 34px 38px}
+.svc .n{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--copper);line-height:1;margin-bottom:22px}
 .svc h3{margin-bottom:12px}
-.svc p{color:var(--soft);font-size:15px;margin:0}
+.svc p{color:var(--soft);font-size:14px;margin:0}
 @media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.svc{grid-template-columns:1fr}}
 
-/* commitment */
-.commit{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,88px);align-items:center}
+.pull{padding:clamp(90px,12vw,150px) 0;text-align:center}
+.pull blockquote{font-size:clamp(30px,3.8vw,50px);font-style:italic;max-width:24ch;margin:0 auto}
+.pull cite{display:block;font-style:normal;font-size:11px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--sand);margin-top:30px}
+
+.commit{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,7vw,100px);align-items:center}
 .commit img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.three{display:grid;gap:26px;margin:34px 0 38px}
-.three div{border-top:1px solid #4d3a30;padding-top:18px}
-.three h3{margin-bottom:6px}
-.three p{color:#d2c3b5;margin:0;font-size:15px}
+.three{display:grid;gap:26px;margin:36px 0 40px}
+.three div{border-top:1px solid var(--line);padding-top:18px}
+.three h3{margin-bottom:6px;color:var(--choc)}
+.three p{color:var(--soft);margin:0;font-size:14px}
 @media(max-width:860px){.commit{grid-template-columns:1fr}.commit img{aspect-ratio:4/3}}
 
-/* look book */
-.book{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:10px;margin-top:52px}
-.book figure{margin:0;position:relative;overflow:hidden}
-.book img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.book{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:250px;gap:12px;margin-top:56px}
+.book figure{margin:0;position:relative;overflow:hidden;background:var(--line)}
+.book img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
 .book figure:hover img{transform:scale(1.04)}
-.book figcaption{position:absolute;left:0;bottom:0;right:0;padding:26px 14px 12px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(28,19,15,.6))}
+.book figcaption{position:absolute;left:0;bottom:0;right:0;padding:30px 16px 14px;font-size:10px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(36,20,14,.6))}
 .book .w{grid-column:span 2}.book .t{grid-row:span 2}
-@media(max-width:860px){.book{grid-template-columns:1fr 1fr;grid-auto-rows:190px}}
-.note{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:860px){.book{grid-template-columns:1fr 1fr;grid-auto-rows:200px}}
+.note{font-size:12px;color:var(--mute);margin-top:20px}
 
-/* team */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:60px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.reviews figure{margin:0;background:var(--paper);border:1px solid var(--line);padding:38px 32px 30px;display:flex;flex-direction:column}
+.reviews .q{font-family:"Cormorant Garamond",serif;font-size:54px;line-height:.6;color:var(--copper);height:26px}
+.reviews blockquote{font-size:21px;line-height:1.4;font-weight:400;flex:1}
+.reviews figcaption{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.reviews figcaption span{display:block;color:var(--mute);font-weight:400;letter-spacing:.12em;margin-top:4px}
+@media(max-width:960px){.reviews{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.reviews{grid-template-columns:1fr}}
+
+.brands{padding:64px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.brands .row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 54px;margin-top:22px;font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2vw,26px);color:var(--soft);letter-spacing:.04em}
+
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:52px;margin-top:64px}
 .team article{text-align:center}
-.team img{width:170px;height:170px;border-radius:50%;object-fit:cover;margin:0 auto 26px;box-shadow:0 0 0 1px var(--sand),0 0 0 7px var(--concrete),0 0 0 8px var(--sand)}
-.team h3{letter-spacing:.14em}
-.team .role{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute);margin:8px 0 16px}
-.team p{color:var(--soft);font-size:15px;max-width:34ch;margin:0 auto}
-@media(max-width:820px){.team{grid-template-columns:1fr;gap:56px}}
+.team img{width:180px;height:180px;border-radius:50%;object-fit:cover;margin:0 auto 28px;box-shadow:0 0 0 1px var(--sand),0 0 0 8px var(--ivory),0 0 0 9px var(--sand)}
+.team h4{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:26px;margin:0}
+.team .role{font-size:10px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--copper);margin:8px 0 16px}
+.team p{color:var(--soft);font-size:14px;max-width:34ch;margin:0 auto}
+@media(max-width:820px){.team{grid-template-columns:1fr;gap:60px}}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:56px;counter-reset:s}
-.steps div{border-top:1px solid var(--black);padding-top:20px}
-.steps div::before{counter-increment:s;content:"0" counter(s);display:block;font-size:12px;letter-spacing:.2em;color:var(--mute);margin-bottom:14px}
-.steps h3{margin-bottom:10px;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:60px;counter-reset:s}
+.steps div{border-top:1px solid var(--choc);padding-top:22px}
+.steps div::before{counter-increment:s;content:"0" counter(s);display:block;font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--copper);line-height:1;margin-bottom:14px}
+.steps h3{margin-bottom:10px}
 .steps p{color:var(--soft);font-size:14px;margin:0}
 @media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 
-/* contact, like a contractor's contact block */
-.contact{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(36px,6vw,80px)}
-.info{display:grid;gap:22px;margin-top:34px}
+.contact{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(40px,6vw,84px)}
+.info{display:grid;gap:22px;margin-top:36px}
 .info div{border-left:1px solid var(--sand);padding-left:18px}
-.info h3{font-size:11px;color:var(--sand);margin-bottom:4px}
-.info p{margin:0;font-size:16px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;align-content:start}
+.info h3{font-size:10px;color:var(--sand);margin-bottom:4px}
+.info p{margin:0;font-size:15px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px 22px;align-content:start}
 form .full{grid-column:1/-1}
-label{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);margin-bottom:7px}
-input,select,textarea{width:100%;font:300 16px Montserrat,sans-serif;color:#fff;background:transparent;border:0;border-bottom:1px solid #6b5447;padding:9px 0;border-radius:0}
-select option{color:#111}
+label{display:block;font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);margin-bottom:8px}
+input,select,textarea{width:100%;font:300 15px Montserrat,sans-serif;color:#fff;background:transparent;border:0;border-bottom:1px solid #6e5244;padding:9px 0;border-radius:0}
+select option{color:#22150f}
 textarea{min-height:96px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:#fff}
-.sent{display:none;grid-column:1/-1;font-size:14px;color:#efe6dd;border:1px solid #6b5447;padding:12px 16px}
+.sent{display:none;grid-column:1/-1;font-size:13px;color:#efe4d8;border:1px solid #6e5244;padding:12px 16px}
 @media(max-width:860px){.contact{grid-template-columns:1fr}}
 @media(max-width:520px){form{grid-template-columns:1fr}}
 
-/* footer */
-footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding:64px 0 30px;font-size:14px}
+footer{background:var(--deep);color:#c9b8a8;padding:70px 0 30px;font-size:13px}
 .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
-.cols h3{color:#fff;font-size:12px;margin-bottom:16px}
+.cols h3{color:#fff;font-size:11px;margin-bottom:16px}
 .cols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .cols a:hover{color:#fff}
-.foot .logo b{color:#fff}.foot .logo small{color:var(--sand)}
-.legal{margin-top:52px;padding-top:22px;border-top:1px solid #3a2a22;font-size:12px;color:#9a877a;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.foot .logo b{color:#fff}
+.legal{margin-top:56px;padding-top:22px;border-top:1px solid #3c2a21;font-size:11px;color:#9b8777;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:860px){.cols{grid-template-columns:1fr 1fr}}
 </style>
 </head>
@@ -150,7 +164,7 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
 <div class="draft">Draft for review. Not published.</div>
 
 <div class="topbar"><div class="wrap">
-  <span>Silicon Valley, California</span>
+  <span>Silicon Valley, California &nbsp;·&nbsp; By appointment</span>
   <span><a href="tel:+14088696815">+1 (408) 869-6815</a> &nbsp;·&nbsp; <a href="mailto:info@primor-interiors.com">info@primor-interiors.com</a> &nbsp;·&nbsp; CSLB Lic. #1086960 (B)</span>
 </div></div>
 
@@ -159,24 +173,27 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
     <a class="logo" href="#top" aria-label="Zandberg Design and Build, home"><b>ZANDBERG</b><small>DESIGN &amp; BUILD</small></a>
     <nav class="links" aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#work">Look book</a>
-      <a href="#team">About us</a>
+      <a href="#work">Portfolio</a>
+      <a href="#reviews">Clients</a>
+      <a href="#team">Our story</a>
       <a href="#process">Process</a>
-      <a href="#contact">Contact</a>
     </nav>
-    <a class="btn" href="#contact">Book a consultation</a>
+    <a class="btn" href="#contact">Private consultation</a>
   </div>
 </header>
 
 <section class="hero" id="top" style="padding:0" aria-label="Featured projects">
-  <div class="slide on" style="background-image:url(img/living1.jpg)" role="img" aria-label="Bright living room with a dining area"></div>
-  <div class="slide" style="background-image:url(img/kitchen.jpg)" role="img" aria-label="Modern kitchen with a marble backsplash"></div>
-  <div class="slide" style="background-image:url(img/living2.jpg)" role="img" aria-label="Living and dining space with clean lines"></div>
+  <div class="slide on" style="background-image:url(img/hero1.jpg)" role="img" aria-label="Open living space with a kitchen island and herringbone oak floors"></div>
+  <div class="slide" style="background-image:url(img/hero2.jpg)" role="img" aria-label="Calm living room with sheer curtains and an ivory sofa"></div>
+  <div class="slide" style="background-image:url(img/hero3.jpg)" role="img" aria-label="Living room with a curved built-in cabinet"></div>
   <div class="copy"><div class="wrap">
-    <div class="eyebrow">Where vision leads home</div>
-    <h1>Design and construction, under one roof.</h1>
-    <p>Considered renovations for Silicon Valley homes. One family team takes you from the first sketch to the final walkthrough.</p>
-    <a class="btn light" href="#contact">Book a consultation</a>
+    <div class="eyebrow">Interior design &amp; construction · Silicon Valley</div>
+    <h1>Where vision <em>leads home.</em></h1>
+    <p>One family team designs and builds your home, from the first sketch to the final walkthrough. One contract, one budget, and nothing lost in between.</p>
+    <div class="ctas">
+      <a class="btn light" href="#contact">Book a private consultation</a>
+      <a class="btn line" href="#work">View our work</a>
+    </div>
   </div></div>
   <div class="dots" role="group" aria-label="Choose a photo">
     <button aria-label="Photo 1" aria-current="true"></button>
@@ -185,88 +202,129 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
   </div>
 </section>
 
+<div class="trust"><div class="wrap">
+  <span>CSLB licensed contractor</span>
+  <span>Design and build, one team</span>
+  <span>Fixed, transparent pricing</span>
+  <span>One point of contact</span>
+</div></div>
+
 <section class="intro center">
   <div class="wrap">
     <div class="eyebrow">Zandberg Design &amp; Build</div>
-    <h2>A home that feels exactly like you, down to the last detail.</h2>
-    <p class="lead">We believe good design does more than upgrade how a home looks. It shapes how you live in it every day. We bring an interior designer's eye, a licensed builder's hands and a clear budget to every project, so the home you imagine is the home you move into.</p>
+    <h2>A home that feels exactly like you, <em>down to the last detail.</em></h2>
+    <p class="lead">Good design does more than change how a home looks. It changes how you live in it every day. We bring an interior designer's eye, a licensed builder's craft and a clear, honest budget to every project, so the home you imagine is the home you move into.</p>
+    <div class="sig">Perri, Amit &amp; Tom Zandberg</div>
   </div>
 </section>
 
-<section class="concrete" id="services">
+<section class="ivory" id="services">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Services</div>
-      <h2>Everything your renovation needs</h2>
+      <h2>Everything your home needs, <em>under one roof</em></h2>
     </div>
     <div class="svc">
       <div><div class="n">01</div><h3>Interior design</h3><p>Space planning, materials, lighting and furnishings, designed around the way you live.</p></div>
-      <div><div class="n">02</div><h3>Kitchens</h3><p>Custom kitchens planned for cooking, gathering and quiet mornings.</p></div>
-      <div><div class="n">03</div><h3>Bathrooms</h3><p>Calm, spa-like bathrooms with lasting materials and precise detailing.</p></div>
-      <div><div class="n">04</div><h3>Whole-home remodels</h3><p>Full renovations managed as one project, with one schedule and one budget.</p></div>
+      <div><div class="n">02</div><h3>Kitchens</h3><p>Custom kitchens made for cooking, gathering and quiet mornings.</p></div>
+      <div><div class="n">03</div><h3>Bathrooms</h3><p>Spa-like bathrooms with lasting materials and precise detailing.</p></div>
+      <div><div class="n">04</div><h3>Whole-home remodels</h3><p>Full renovations run as one project, with one schedule and one budget.</p></div>
       <div><div class="n">05</div><h3>Additions &amp; ADUs</h3><p>More room for family, guests or work, including garage conversions.</p></div>
       <div><div class="n">06</div><h3>Exteriors &amp; finishes</h3><p>Flooring, windows, doors and exterior remodeling that complete the picture.</p></div>
     </div>
   </div>
 </section>
 
-<section class="dark">
+<section class="dark pull">
+  <div class="wrap">
+    <blockquote>"We stayed at a hotel of the very highest level, and found that the shower you designed for us at home is far more indulgent."</blockquote>
+    <cite>Private client · Translated from Hebrew</cite>
+  </div>
+</section>
+
+<section>
   <div class="wrap commit">
-    <img src="img/closet.jpg" alt="Primary suite with custom millwork">
+    <img src="img/perri_sofa.jpg" alt="Perri Zandberg in a living room she designed">
     <div>
       <div class="eyebrow">Our commitment</div>
-      <h2>Your vision, built without surprises.</h2>
+      <h2>Your vision, <em>built without surprises.</em></h2>
       <div class="three">
-        <div><h3>One team</h3><p>Design and construction work together from day one, so nothing gets lost between them.</p></div>
+        <div><h3>One team</h3><p>Design and construction work together from day one, so nothing is lost between the drawing and the build.</p></div>
         <div><h3>One contract</h3><p>A single agreement and one point of contact for the whole project.</p></div>
-        <div><h3>One budget</h3><p>Clear pricing up front and full transparency as the work moves forward.</p></div>
+        <div><h3>One budget</h3><p>Clear pricing up front and full transparency as the work moves forward, led by a designer who has managed budgets in the billions.</p></div>
       </div>
-      <a class="btn light" href="#contact">Talk to us</a>
+      <a class="btn" href="#contact">Talk to us</a>
     </div>
   </div>
 </section>
 
-<section id="work">
+<section class="ivory" id="work">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow">Look book</div>
+      <div class="eyebrow">Portfolio</div>
       <h2>Selected work</h2>
     </div>
     <div class="book">
-      <figure class="w"><img src="img/living2.jpg" alt="Living and dining room" loading="lazy"><figcaption>Living and dining</figcaption></figure>
-      <figure class="t"><img src="img/bath.jpg" alt="Bathroom" loading="lazy"><figcaption>Bathroom</figcaption></figure>
-      <figure class="t"><img src="img/closet2.jpg" alt="Walk-in closet" loading="lazy"><figcaption>Walk-in closet</figcaption></figure>
-      <figure class="w"><img src="img/kitchen.jpg" alt="Kitchen" loading="lazy"><figcaption>Kitchen</figcaption></figure>
-      <figure class="w"><img src="img/outdoor.jpg" alt="Garden and exterior" loading="lazy"><figcaption>Garden and exterior</figcaption></figure>
-      <figure class="w"><img src="img/living1.jpg" alt="Living room" loading="lazy"><figcaption>Living room</figcaption></figure>
+      <figure class="w"><img src="img/p_sofa.jpg" alt="Living room with an ivory sofa and framed artwork" loading="lazy"><figcaption>Living room</figcaption></figure>
+      <figure class="t"><img src="img/p_bath.jpg" alt="Bathroom with chocolate fluted glass and copper fixtures" loading="lazy"><figcaption>Primary bath</figcaption></figure>
+      <figure class="t"><img src="img/p_bedroom.jpg" alt="Bedroom with oak wardrobes and fluted glass doors" loading="lazy"><figcaption>Primary suite</figcaption></figure>
+      <figure class="w"><img src="img/p_shower.jpg" alt="Walk-in shower with fluted glass and stone tiles" loading="lazy"><figcaption>Guest bath</figcaption></figure>
+      <figure class="t"><img src="img/p_bath2.jpg" alt="Powder room with a round mirror and copper faucet" loading="lazy"><figcaption>Powder room</figcaption></figure>
+      <figure class="w"><img src="img/p_vanity.jpg" alt="Double vanity in warm stone and oak" loading="lazy"><figcaption>Double vanity</figcaption></figure>
+      <figure class="t"><img src="img/p_bedroom2.jpg" alt="Bedroom corner with built-in oak storage" loading="lazy"><figcaption>Built-in storage</figcaption></figure>
+      <figure class="w"><img src="img/p_kids.jpg" alt="Child's room with a built-in desk and display shelf" loading="lazy"><figcaption>Children's room</figcaption></figure>
     </div>
-    <p class="note center">Homes designed and renovated by Perri Zandberg in Israel. Silicon Valley projects will be added here.</p>
+    <p class="note center">Homes designed by Perri Zandberg in Israel. Photography by Peled Studios. Silicon Valley projects will be added here.</p>
   </div>
 </section>
 
-<section class="concrete" id="team">
+<section id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Client words</div>
+      <h2>What our clients <em>say</em></h2>
+    </div>
+    <div class="reviews">
+      <figure><div class="q">“</div><blockquote>Working with you was simply a gift. From the very first moment we felt we were in safe hands, with someone who truly understood how we think and the home we dreamed of.</blockquote><figcaption>Simona S.<span>Interior design client · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>She listened to our needs, asked the right questions, and blended personal taste, practicality and innovation into a perfect design, with precise attention to every detail.</blockquote><figcaption>Homeowners<span>Apartment renovation · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>Every solution was spot on. Even when we didn't know what we wanted, somehow you knew. We are so happy we chose you.</blockquote><figcaption>Homeowners<span>Interior design client · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>Your diligence, creativity and unique style turned our living room into a warm, homey place, exactly as I dreamed.</blockquote><figcaption>Homeowner<span>Living room design · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>As a professional kitchen and bathroom designer, I work with many different general contractors and have never worked with a company so consistently "on their game."</blockquote><figcaption>Bryan F.<span>Google review of Masterpiece Design &amp; Build</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>We always knew what was happening and timelines were respected. That kind of integrity is rare, and it showed in the finished product.</blockquote><figcaption>Denise R.<span>Google review of Masterpiece Design &amp; Build</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="brands center">
+  <div class="wrap">
+    <div class="eyebrow" style="margin:0">Brands our builders install</div>
+    <div class="row"><span>Kohler</span><span>American Standard</span><span>Sherwin-Williams</span><span>Watts</span><span>Vintage Hardwood Flooring</span></div>
+  </div>
+</div>
+
+<section class="ivory" id="team">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">A family business</div>
-      <h2>Meet the Zandbergs</h2>
-      <p class="lead" style="margin-top:22px">Our story began with our own homes. We renovated one, sold it, and kept going, one home after another. Today we bring that experience to yours.</p>
+      <h2>Meet the <em>Zandbergs</em></h2>
+      <p class="lead" style="margin-top:24px">Our story began with our own homes. We renovated one, sold it, and kept going, one home after another. Today we bring that experience, and that care, to yours.</p>
     </div>
     <div class="team">
       <article>
         <img src="img/team1.jpg" alt="Perri Zandberg">
-        <h3>Perri (Primor) Zandberg</h3>
+        <h4>Perri (Primor) Zandberg</h4>
         <div class="role">Interior designer</div>
         <p>Economist (B.A.) and MBA, with years of management in banking and a department of economists overseeing budgets in the billions. Perri sees the finished space from the very first visit, then plans every detail and every dollar to get there.</p>
       </article>
       <article>
         <img src="img/team0.jpg" alt="Amit Zandberg">
-        <h3>Amit Zandberg</h3>
+        <h4>Amit Zandberg</h4>
         <div class="role">General contractor</div>
         <p>CSLB licensed, class B. Founder of Masterpiece Design &amp; Build in Los Gatos: kitchens, bathrooms, complete remodels, flooring, exteriors and garage conversions.</p>
       </article>
       <article>
         <img src="img/team2.jpg" alt="Tom Zandberg">
-        <h3>Tom (Tamir) Zandberg</h3>
+        <h4>Tom (Tamir) Zandberg</h4>
         <div class="role">Project manager</div>
         <p>Industrial and management engineer with 15 years in the defense industry. Your one point of contact, keeping every project on schedule.</p>
       </article>
@@ -278,10 +336,10 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">How we work</div>
-      <h2>A clear path, step by step</h2>
+      <h2>A clear path, <em>step by step</em></h2>
     </div>
     <div class="steps">
-      <div><h3>Consultation</h3><p>We meet at your home, listen, and understand what you want and what you want to spend.</p></div>
+      <div><h3>Consultation</h3><p>We meet at your home, listen, and understand what you want and what you want to invest.</p></div>
       <div><h3>Concept</h3><p>A design direction with layouts, materials and a first budget.</p></div>
       <div><h3>Design &amp; pricing</h3><p>Detailed plans, selections and a fixed proposal you can trust.</p></div>
       <div><h3>Build</h3><p>Our licensed team builds it, with regular updates from one point of contact.</p></div>
@@ -294,8 +352,8 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
   <div class="wrap contact">
     <div>
       <div class="eyebrow">Contact</div>
-      <h2>Let's design your home together.</h2>
-      <p class="lead" style="margin-top:22px">Call us or fill out the form to book a consultation.</p>
+      <h2>Let's design <em>your home together.</em></h2>
+      <p class="lead" style="margin-top:24px">Tell us about your home and we'll set up a private consultation.</p>
       <div class="info">
         <div><h3>Phone</h3><p><a href="tel:+14088696815">+1 (408) 869-6815</a></p></div>
         <div><h3>Email</h3><p><a href="mailto:info@primor-interiors.com">info@primor-interiors.com</a></p></div>
@@ -313,9 +371,9 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
         <select id="time" name="time"><option value="">Choose one</option><option>Morning</option><option>Afternoon</option></select></div>
       <div><label for="type">Project</label>
         <select id="type" name="type"><option value="">Choose one</option><option>Kitchen</option><option>Bathroom</option><option>Whole-home remodel</option><option>Addition or ADU</option><option>Interior design only</option><option>Something else</option></select></div>
-      <div><label for="budget">Budget range</label>
+      <div><label for="budget">Investment range</label>
         <select id="budget" name="budget"><option value="">Choose one</option><option>$100K to $250K</option><option>$250K to $500K</option><option>$500K to $1M</option><option>Over $1M</option><option>Not sure yet</option></select></div>
-      <div class="full"><label for="msg">Tell us about your project</label><textarea id="msg" name="msg"></textarea></div>
+      <div class="full"><label for="msg">Tell us about your home</label><textarea id="msg" name="msg"></textarea></div>
       <div class="full"><button class="btn light" type="submit">Request a consultation</button></div>
       <div class="sent" id="sent" role="status">Thank you. This is a draft site, so the form isn't connected yet. Nothing was sent.</div>
     </form>
@@ -327,9 +385,9 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
     <div class="cols">
       <div class="foot">
         <div class="logo"><b>ZANDBERG</b><small>DESIGN &amp; BUILD</small></div>
-        <p style="margin-top:20px;max-width:32ch">Interior design and construction for Silicon Valley homes, from one family team.</p>
+        <p style="margin-top:22px;max-width:32ch">Interior design and construction for Silicon Valley homes, from one family team.</p>
       </div>
-      <div><h3>About us</h3><ul><li><a href="#team">Our team</a></li><li><a href="#process">Process</a></li><li><a href="#work">Look book</a></li></ul></div>
+      <div><h3>Studio</h3><ul><li><a href="#team">Our story</a></li><li><a href="#process">Process</a></li><li><a href="#work">Portfolio</a></li><li><a href="#reviews">Clients</a></li></ul></div>
       <div><h3>Services</h3><ul><li><a href="#services">Interior design</a></li><li><a href="#services">Kitchens &amp; bathrooms</a></li><li><a href="#services">Whole-home remodels</a></li><li><a href="#services">Additions &amp; ADUs</a></li></ul></div>
       <div><h3>Contact</h3><ul><li><a href="tel:+14088696815">+1 (408) 869-6815</a></li><li><a href="mailto:info@primor-interiors.com">info@primor-interiors.com</a></li><li>Silicon Valley, California</li></ul></div>
     </div>
@@ -345,7 +403,7 @@ footer{background:var(--deep);color:#c9b9ab;border-top:1px solid #3a2a22;padding
   const slides=[...document.querySelectorAll('.slide')], dots=[...document.querySelectorAll('.dots button')];
   let i=0, timer;
   const show=n=>{slides[i].classList.remove('on');dots[i].setAttribute('aria-current','false');i=n;slides[i].classList.add('on');dots[i].setAttribute('aria-current','true')};
-  const start=()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show((i+1)%slides.length),6000)};
+  const start=()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show((i+1)%slides.length),6500)};
   dots.forEach((d,n)=>d.addEventListener('click',()=>{clearInterval(timer);show(n);start()}));
   start();
   const f=document.getElementById('f');
