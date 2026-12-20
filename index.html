@@ -116,7 +116,10 @@ section{padding:clamp(80px,11vw,140px) 0}
 @media(max-width:620px){.reviews{grid-template-columns:1fr}}
 
 .brands{padding:64px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
-.brands .row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 54px;margin-top:24px;font-family:Jost,sans-serif;font-weight:400;font-size:clamp(13px,1.2vw,15px);color:var(--black);letter-spacing:.24em;text-transform:uppercase}
+.brands .row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px 64px;margin-top:32px}
+.brands .row img{display:block;width:auto;opacity:.82}
+.brands .row .kohler{height:44px}.brands .row .as{height:30px}.brands .row .sw{height:40px}.brands .row .watts{height:30px}
+@media(max-width:600px){.brands .row{gap:24px 40px}.brands .row .kohler{height:36px}.brands .row .as{height:24px}.brands .row .sw{height:34px}.brands .row .watts{height:24px}}
 
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:52px;margin-top:64px}
 .team article{text-align:center}
@@ -279,10 +282,10 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
       <h2>What our clients <em>say</em></h2>
     </div>
     <div class="reviews">
-      <figure><div class="q">“</div><blockquote>We stayed at a hotel of the very highest level, and found that the shower you designed for us at home is far more indulgent.</blockquote><figcaption>Homeowners<span>Bathroom design · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>We stayed at a hotel of the very highest level, and found that the shower you designed for us at home is far more indulgent.</blockquote><figcaption>Elad O.<span>Bathroom design · Translated from Hebrew</span></figcaption></figure>
       <figure><div class="q">“</div><blockquote>Working with you was simply a gift. From the very first moment we felt we were in safe hands, with someone who truly understood how we think and the home we dreamed of.</blockquote><figcaption>Simona S.<span>Interior design client · Translated from Hebrew</span></figcaption></figure>
-      <figure><div class="q">“</div><blockquote>She listened to our needs, asked the right questions, and blended personal taste, practicality and innovation into a perfect design, with precise attention to every detail.</blockquote><figcaption>Homeowners<span>Apartment renovation · Translated from Hebrew</span></figcaption></figure>
-      <figure><div class="q">“</div><blockquote>Every solution was spot on. Even when we didn't know what we wanted, somehow you knew. We are so happy we chose you.</blockquote><figcaption>Homeowners<span>Interior design client · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>She listened to our needs, asked the right questions, and blended personal taste, practicality and innovation into a perfect design, with precise attention to every detail.</blockquote><figcaption>Ronen &amp; Ori C.<span>Apartment renovation · Translated from Hebrew</span></figcaption></figure>
+      <figure><div class="q">“</div><blockquote>Every solution was spot on. Even when we didn't know what we wanted, somehow you knew. We are so happy we chose you.</blockquote><figcaption>Gal B.<span>Interior design client · Translated from Hebrew</span></figcaption></figure>
       <figure><div class="q">“</div><blockquote>As a professional kitchen and bathroom designer, I work with many different general contractors and have never worked with a company so consistently "on their game."</blockquote><figcaption>Bryan F.<span>Google review of Masterpiece Design &amp; Build</span></figcaption></figure>
       <figure><div class="q">“</div><blockquote>We always knew what was happening and timelines were respected. That kind of integrity is rare, and it showed in the finished product.</blockquote><figcaption>Denise R.<span>Google review of Masterpiece Design &amp; Build</span></figcaption></figure>
     </div>
@@ -292,7 +295,7 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 <div class="brands center">
   <div class="wrap">
     <div class="eyebrow" style="margin:0">Brands our builders install</div>
-    <div class="row"><span>Kohler</span><span>American Standard</span><span>Sherwin-Williams</span><span>Watts</span><span>Vintage Hardwood Flooring</span></div>
+    <div class="row"><img class="kohler" src="img/kohler.png" alt="Kohler"><img class="as" src="img/american-standard.png" alt="American Standard"><img class="sw" src="img/sherwin-williams.png" alt="Sherwin-Williams"><img class="watts" src="img/watts.png" alt="Watts"></div>
   </div>
 </div>
 
