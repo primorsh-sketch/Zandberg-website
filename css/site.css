@@ -222,3 +222,10 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 .thanks{min-height:60vh;display:flex;align-items:center}
 .steps.s3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:820px){.steps.s3{grid-template-columns:1fr}}
+
+/* hero: darker photo so the text reads easily */
+.hero::after{background:linear-gradient(90deg,rgba(17,17,17,.78) 0%,rgba(17,17,17,.6) 45%,rgba(17,17,17,.4) 100%),linear-gradient(180deg,rgba(17,17,17,0) 45%,rgba(17,17,17,.55) 100%)}
+.hero .copy{text-shadow:0 1px 14px rgba(0,0,0,.35)}
+.hero p{color:#fff}
+.hero .eyebrow{color:#e6d3c0}
+@media(max-width:860px){.hero::after{background:rgba(17,17,17,.62)}}
