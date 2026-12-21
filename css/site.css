@@ -229,3 +229,12 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 .hero p{color:#fff}
 .hero .eyebrow{color:#e6d3c0}
 @media(max-width:860px){.hero::after{background:rgba(17,17,17,.62)}}
+/* hero on phones: text starts near the top, no empty band */
+@media(max-width:760px){
+  .hero{height:auto;min-height:0}
+  .hero .copy{position:relative;bottom:auto;padding:48px 0 70px}
+  .hero h1{font-size:clamp(36px,10vw,46px)}
+  .hero p{margin:16px 0 26px}
+  .hero .ctas .btn{padding:13px 22px}
+  .dots{bottom:22px}
+}
