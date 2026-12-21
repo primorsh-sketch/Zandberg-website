@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zandberg-design-build.com/sitemap.xml
