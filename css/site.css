@@ -57,7 +57,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(251,248,243,.96);backdrop
 .trust span:first-child{border-left:0}
 @media(max-width:860px){.trust .wrap{grid-template-columns:1fr 1fr}.trust span{border-left:0}}
 
-section{padding:clamp(80px,11vw,140px) 0}
+section{padding:clamp(56px,7vw,104px) 0}
 .ivory{background:var(--ivory)}
 .dark{background:var(--choc);color:#fff}
 .dark .lead{color:#dccbbb}.dark .eyebrow{color:var(--sand)}
@@ -240,7 +240,7 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 }
 
 /* construction portfolio (Masterpiece) */
-#construction{padding-bottom:clamp(48px,6vw,80px)}
+#construction{padding-bottom:clamp(40px,5vw,72px)}
 .mp{display:grid;grid-template-columns:1fr 1fr;gap:36px 28px;margin-top:44px}
 .mp figure{margin:0}
 .mp .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -253,5 +253,9 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 .mp .row3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 #construction .credit{text-align:center;font-size:13px;font-weight:400;color:var(--soft);margin:40px auto 0;max-width:46ch}
 #construction .lead{margin-top:22px}
-#construction+section{padding-top:clamp(56px,7vw,100px)}
+#construction+section{padding-top:clamp(40px,5vw,80px)}
 @media(max-width:760px){.mp{grid-template-columns:1fr;gap:30px}.mp .row3{grid-template-columns:1fr;gap:30px}}
+/* tighter spacing between blocks */
+.svc,.book,.reviews,.team,.steps{margin-top:44px}
+.brands{padding:48px 0}
+@media(max-width:760px){.svc,.book,.reviews,.team,.steps,.mp{margin-top:32px}.brands{padding:36px 0}.team{gap:44px}.mp,.mp .row3{gap:26px}}
