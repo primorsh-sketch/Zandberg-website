@@ -260,4 +260,4 @@ footer{background:var(--black);color:#bdb3a9;padding:70px 0 30px;font-size:13px}
 .svc,.book,.reviews,.team,.steps{margin-top:44px}
 .brands{padding:48px 0}
 @media(max-width:760px){.svc,.book,.reviews,.team,.steps,.mp{margin-top:32px}.brands{padding:36px 0}.team{gap:44px}.mp,.mp .row3{gap:26px}}
-@media(max-width:760px){.mp .pair{grid-template-columns:1fr}.mp .row3 img{aspect-ratio:4/5}}
+@media(max-width:760px){.mp .pair{grid-template-columns:1fr}}
